@@ -66,7 +66,7 @@ get_preset_dir() {
 # 检查是否已安装
 check_existing() {
     if [ -d "$PRESET_DIR" ]; then
-        warn "检测到已安装的超级模式预设"
+        warn "检测到已安装的超神模式预设"
         read -p "是否覆盖安装? (y/N): " -n 1 -r
         echo
         if [[ ! $REPLY =~ ^[Yy]$ ]]; then
@@ -85,7 +85,7 @@ download_preset() {
     trap 'rm -rf "$TEMP_DIR"' EXIT
     
     # 从 GitHub 下载
-    REPO_URL="https://github.com/YOUR_USERNAME/dsh-super-mode-preset"
+    REPO_URL="https://github.com/liulei0803/dsh-super-mode-preset"
     
     if command -v curl &> /dev/null; then
         curl -fsSL "$REPO_URL/archive/refs/heads/main.tar.gz" -o "$TEMP_DIR/preset.tar.gz"
@@ -133,7 +133,7 @@ install_preset() {
 show_post_install() {
     echo
     echo -e "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-    echo -e "${GREEN}  🎉 超级模式预设安装成功！${NC}"
+    echo -e "${GREEN}  🎉 超神模式预设安装成功！${NC}"
     echo -e "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
     echo
     echo -e "${BLUE}📍 安装位置:${NC}"
@@ -141,7 +141,7 @@ show_post_install() {
     echo
     echo -e "${BLUE}📋 下一步操作:${NC}"
     echo "   1. 重启 DSH Desktop"
-    echo "   2. 创建新会话时，在预设选择器中选择「超级模式」"
+    echo "   2. 创建新会话时，在预设选择器中选择「超神模式」"
     echo "   3. 享受更强大的 AI 编码体验！"
     echo
     echo -e "${YELLOW}💡 提示:${NC}"
@@ -149,7 +149,7 @@ show_post_install() {
     echo "   - 适合复杂架构设计、大规模重构、深度调试等场景"
     echo
     echo -e "${BLUE}📖 更多信息:${NC}"
-    echo "   https://github.com/YOUR_USERNAME/dsh-super-mode-preset"
+    echo "   https://github.com/liulei0803/dsh-super-mode-preset"
     echo
 }
 
@@ -157,7 +157,7 @@ show_post_install() {
 main() {
     echo
     echo -e "${BLUE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-    echo -e "${BLUE}  🚀 超级模式预设安装程序${NC}"
+    echo -e "${BLUE}  🚀 超神模式预设安装程序${NC}"
     echo -e "${BLUE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
     echo
     
