@@ -59,8 +59,10 @@ irm https://raw.githubusercontent.com/liulei0803/dsh-super-mode-preset/main/inst
    ```
 
 2. Copy the `super-mode` directory to your DSH presets folder:
-   - **Windows**: `%USERPROFILE%\.dsh\.agent-presets\super-mode\`
-   - **macOS/Linux**: `~/.dsh/.agent-presets/super-mode/`
+   - **Windows**: `%USERPROFILE%\.dsh\.agent-presets\super-mode\` (or `%DSH_HOME%\.agent-presets\super-mode\` if set)
+   - **macOS/Linux**: `~/.dsh/.agent-presets/super-mode/` (or `$DSH_HOME/.agent-presets/super-mode/` if set)
+   
+   > **Note**: The preset root directory is determined by the `DSH_HOME` environment variable. If not set, it defaults to `~/.dsh`. Some installations may use different paths like `~/.config/dsh-desktop-dev/harness`.
 
 3. Restart DSH Desktop
 
@@ -136,8 +138,10 @@ irm https://raw.githubusercontent.com/liulei0803/dsh-super-mode-preset/main/inst
    ```
 
 2. 将 `super-mode` 目录复制到 DSH 预设文件夹：
-   - **Windows**: `%USERPROFILE%\.dsh\.agent-presets\super-mode\`
-   - **macOS/Linux**: `~/.dsh/.agent-presets/super-mode/`
+   - **Windows**: `%USERPROFILE%\.dsh\.agent-presets\super-mode\`（或 `%DSH_HOME%\.agent-presets\super-mode\` 如果设置了）
+   - **macOS/Linux**: `~/.dsh/.agent-presets/super-mode/`（或 `$DSH_HOME/.agent-presets/super-mode/` 如果设置了）
+   
+   > **注意**：预设根目录由 `DSH_HOME` 环境变量决定。如果未设置，默认为 `~/.dsh`。某些安装可能使用不同路径，如 `~/.config/dsh-desktop-dev/harness`。
 
 3. 重启 DSH Desktop
 
