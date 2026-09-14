@@ -66,7 +66,7 @@ function Test-ExistingInstall {
     param([string]$PresetDir)
     
     if (Test-Path $PresetDir) {
-        Write-Warn "检测到已安装的超级模式预设"
+        Write-Warn "检测到已安装的超神模式预设"
         $response = Read-Host "是否覆盖安装? (y/N)"
         if ($response -notin @('y', 'Y', 'yes', 'Yes')) {
             Write-Info "安装已取消"
@@ -77,7 +77,7 @@ function Test-ExistingInstall {
 
 # 下载预设文件
 function Download-Preset {
-    $repoUrl = "https://github.com/YOUR_USERNAME/dsh-super-mode-preset"
+    $repoUrl = "https://github.com/liulei0803/dsh-super-mode-preset"
     $downloadUrl = "$repoUrl/archive/refs/heads/main.zip"
     
     Write-Info "正在下载预设文件..."
@@ -151,7 +151,7 @@ function Show-PostInstall {
     
     Write-Host ""
     Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Green
-    Write-Host "  🎉 超级模式预设安装成功！" -ForegroundColor Green
+    Write-Host "  🎉 超神模式预设安装成功！" -ForegroundColor Green
     Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Green
     Write-Host ""
     Write-Host "📍 安装位置:" -ForegroundColor Cyan
@@ -159,7 +159,7 @@ function Show-PostInstall {
     Write-Host ""
     Write-Host "📋 下一步操作:" -ForegroundColor Cyan
     Write-Host "   1. 重启 DSH Desktop"
-    Write-Host "   2. 创建新会话时，在预设选择器中选择「超级模式」"
+    Write-Host "   2. 创建新会话时，在预设选择器中选择「超神模式」"
     Write-Host "   3. 享受更强大的 AI 编码体验！"
     Write-Host ""
     Write-Host "💡 提示:" -ForegroundColor Yellow
@@ -167,7 +167,7 @@ function Show-PostInstall {
     Write-Host "   - 适合复杂架构设计、大规模重构、深度调试等场景"
     Write-Host ""
     Write-Host "📖 更多信息:" -ForegroundColor Cyan
-    Write-Host "   https://github.com/YOUR_USERNAME/dsh-super-mode-preset"
+    Write-Host "   https://github.com/liulei0803/dsh-super-mode-preset"
     Write-Host ""
 }
 
@@ -175,7 +175,7 @@ function Show-PostInstall {
 function Main {
     Write-Host ""
     Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Cyan
-    Write-Host "  🚀 超级模式预设安装程序" -ForegroundColor Cyan
+    Write-Host "  🚀 超神模式预设安装程序" -ForegroundColor Cyan
     Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Cyan
     Write-Host ""
     
